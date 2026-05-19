@@ -1,0 +1,94 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 5 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1370 >>
+stream
+BT
+/F1 10 Tf
+54 744 Td
+14 TL
+(Information Security Policy) Tj
+T*
+() Tj
+T*
+(Purpose) Tj
+T*
+(This policy protects company systems, customer data, and employee information from) Tj
+T*
+(unauthorized access or disclosure.) Tj
+T*
+() Tj
+T*
+(Passwords and MFA) Tj
+T*
+(Employees must use unique passwords and multi-factor authentication for company systems.) Tj
+T*
+(Passwords must not be reused across personal and company accounts.) Tj
+T*
+() Tj
+T*
+(Personal Devices) Tj
+T*
+(Personal devices may be used for company work only when enrolled in the approved mobile) Tj
+T*
+(device management program. Devices must use disk encryption, screen lock, and remote) Tj
+T*
+(wipe capability.) Tj
+T*
+() Tj
+T*
+(Data Classification) Tj
+T*
+(Company data is classified as Public, Internal, Confidential, or Restricted. Customer) Tj
+T*
+(records, financial forecasts, security keys, and employee health information are) Tj
+T*
+(Restricted.) Tj
+T*
+() Tj
+T*
+(Incident Reporting) Tj
+T*
+(Lost devices, suspicious emails, accidental disclosure, or suspected compromise must be) Tj
+T*
+(reported to Security within one hour of discovery.) Tj
+T*
+() Tj
+T*
+(AI Tool Usage) Tj
+T*
+(Employees must not paste Restricted data, secrets, access tokens, or customer) Tj
+T*
+(confidential information into external AI tools unless Legal and Security have approved) Tj
+T*
+(the tool and data use case.) Tj
+T*
+() Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000187 00000 n 
+0000001609 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1735
+%%EOF

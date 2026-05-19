@@ -1,0 +1,37 @@
+[
+  {
+    "Rules": [
+      {
+        "ResourceType": "index",
+        "Resource": [
+          "index/aster-policy-rag-vector/*"
+        ],
+        "Permission": [
+          "aoss:CreateIndex",
+          "aoss:DeleteIndex",
+          "aoss:UpdateIndex",
+          "aoss:DescribeIndex",
+          "aoss:ReadDocument",
+          "aoss:WriteDocument"
+        ]
+      },
+      {
+        "ResourceType": "collection",
+        "Resource": [
+          "collection/aster-policy-rag-vector"
+        ],
+        "Permission": [
+          "aoss:DescribeCollectionItems",
+          "aoss:CreateCollectionItems",
+          "aoss:UpdateCollectionItems"
+        ]
+      }
+    ],
+    "Principal": [
+      "arn:aws:iam::851725469799:role/aster-policy-rag-query-role",
+      "arn:aws:iam::851725469799:role/aster-policy-rag-ingest-role",
+      "arn:aws:iam::851725469799:user/aws-de-bootcamp-4",
+      "arn:aws:iam::851725469799:root"
+    ]
+  }
+]

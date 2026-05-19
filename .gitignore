@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+lambda_build/
+lambda_packages/
+.env
+*.zip
+data/extracted_text/*
+!data/extracted_text/.gitkeep
+
